@@ -1,0 +1,162 @@
+.createVoter {
+  width: 95%;
+  margin: 0 auto;
+  margin-block: 2rem;
+  display: grid;
+
+  grid-template-columns: 1fr 3fr 1fr;
+  gap: 2rem;
+}
+
+.voterInfo {
+  position: absolute;
+  top: 12rem;
+  left: 1rem;
+  width: 15 rem;
+  height: 15rem;
+  padding: 1rem;
+  background-color: #231e39;
+  border-radius: 25px;
+  box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.35);
+  color: #b3b8cd;
+  text-align: start;
+}
+
+.voterInfo img {
+  width: 100%;
+  height: 100%;
+  border-radius: 25px;
+}
+
+.voterInfo_paragraph {
+  background-color: #231e39;
+  border-radius: 25px;
+  box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.35);
+  color: #b3b8cd;
+  height: grem;
+  padding: 1rem;
+}
+
+.voterInfo_paragraph p {
+  line-height: 1rem;
+}
+
+.voterInfo_paragraph p span {
+  font-size: 1rem;
+}
+
+/* ////SIDEINFO */
+
+.sideInfo {
+  background-color: rgb(14, 13, 13);
+  padding: 1rem 1rem;
+  border-radius: 1rem;
+  color: #b3b8cd;
+}
+
+.sideInfo_box h4 {
+  background-color: white;
+  color: black;
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+}
+
+.sideInfo_box p {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  text-align: center;
+}
+
+.sideInfo_para {
+  background-color: black;
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+}
+.card {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.card_box {
+  line-height: 1;
+  border: 1px solid #b3b8cd;
+  padding: 0.2rem;
+  box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.35);
+  border-radius: 0.5rem;
+}
+.image img {
+  width: 100%;
+  border-radius: 0.2rem;
+}
+
+/* ///USERLIST */
+
+.createdVoted_info {
+  background-color: black;
+  border-radius: 25px;
+  box-shadow: 10px 10px 15px rgba(0, 0, 0, 0 35);
+  color: #b3b8cd;
+  padding: 2rem;
+}
+
+.voter {
+  background-color: black;
+  border-radius: 25px;
+  box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.35);
+  color: white;
+  padding: 2rem;
+}
+
+.voter_container_box {
+  text-align: center;
+  border: 1px dotted #a4a0a4;
+  border-radius: 5px;
+}
+
+.voter_container_box p {
+  line-height: 0.5s;
+}
+.voter_container_box_div_info p {
+  padding-bottom: 1rem;
+}
+
+/* //INPUT */
+
+.input_container {
+  padding-top: 2rem;
+  width: 80%;
+  margin: 0 auto;
+}
+.Button {
+  text-align: end;
+}
+
+/* MEDIA QUERY */
+@media screen and (max-width: 45em) {
+  .createVoter {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  .voter {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .input_container {
+    width: 100%;
+  }
+  .voterInfo {
+    width: 12rem;
+    height: 12rem;
+    top: 2rem;
+    left: Orem;
+    cursor: pointer;
+  }
+  .voterInfo_paragraph {
+    font-size: 12px;
+    height: 7.5rem;
+  }
+}
